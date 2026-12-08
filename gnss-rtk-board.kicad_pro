@@ -423,6 +423,10 @@
     [
       "85de6a69-2218-42bd-98eb-a6232b064cbd",
       "gnss-rtk-board"
+    ],
+    [
+      "fb8b631c-123b-44b9-a5fe-3e4d64d55984",
+      "01_power_charge"
     ]
   ],
   "text_variables": {},
