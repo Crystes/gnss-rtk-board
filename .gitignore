@@ -4,4 +4,5 @@
 *.lck
 _autosave-*
 fp-info-cache
-docs/.history/
+docs/
+.history/
