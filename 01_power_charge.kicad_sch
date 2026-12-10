@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "68e7a0ea-8c63-42ae-a2c5-a53d44125afd")
+	(uuid "d5922533-b053-454b-8f59-0f7ead11fd01")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Battery_Management:BQ25895RTW"
@@ -5753,7 +5753,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "08d40a44-eb58-4542-bc26-6994f7e6018b")
-		(property "Reference" "C1"
+		(property "Reference" "C2"
 			(at 96.52 38.1062 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5817,7 +5817,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "C1")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -5835,7 +5835,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0cc222b0-6158-4e31-ae24-79836d00291d")
-		(property "Reference" "R8"
+		(property "Reference" "R2"
 			(at 59.69 103.886 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5899,7 +5899,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "R8")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -5916,7 +5916,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "129df012-e468-46b8-a439-daf20e264263")
-		(property "Reference" "C4"
+		(property "Reference" "C5"
 			(at 150.368 39.37 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5980,7 +5980,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "C4")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -5998,7 +5998,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1434ce97-3d4d-4ed7-8d83-79f265c82aa5")
-		(property "Reference" "TP4"
+		(property "Reference" "TP2"
 			(at 66.04 93.2179 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6059,7 +6059,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "TP4")
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -6077,7 +6077,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1c0b152e-affc-4b7f-80df-2698917a8d61")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR02"
 			(at 26.67 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -6138,7 +6138,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "#PWR09")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -6233,7 +6233,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "212026d2-7aec-4ec8-b557-a467cd884515")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR011"
 			(at 148.59 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -6293,7 +6293,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "#PWR03")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -6311,7 +6311,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2316759c-3f3d-4c49-a8fe-4f2591a04fcb")
-		(property "Reference" "R9"
+		(property "Reference" "R1"
 			(at 47.244 104.902 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6375,7 +6375,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "R9")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -6392,7 +6392,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "321a0946-f4da-4206-b73c-b84d853e315b")
-		(property "Reference" "R4"
+		(property "Reference" "R7"
 			(at 143.764 27.4319 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6456,7 +6456,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "R4")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -6473,7 +6473,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3b0c16cd-dcb4-433d-aa68-6b418e863a28")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR09"
 			(at 118.11 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -6533,7 +6533,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "#PWR05")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -6551,7 +6551,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "446247fa-d441-4b5b-af70-140336c667bb")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR07"
 			(at 93.98 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -6611,7 +6611,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "#PWR01")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -6629,7 +6629,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "46566a6e-64b8-46cb-9967-0a0737c46ede")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR01"
 			(at 17.78 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -6689,7 +6689,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "#PWR012")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -6707,7 +6707,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4cc62094-e72a-4b2f-90cc-52d345e8bd3e")
-		(property "Reference" "TP2"
+		(property "Reference" "TP4"
 			(at 121.92 85.5979 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6768,7 +6768,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "TP2")
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -6865,7 +6865,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "521c1b21-5286-413a-9b84-bdb3f53d2379")
-		(property "Reference" "C8"
+		(property "Reference" "C1"
 			(at 26.67 94.996 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6929,7 +6929,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "C8")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -6946,7 +6946,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5634ab14-0d2f-41be-8050-9c890ad16a93")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR06"
 			(at 92.71 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -7006,7 +7006,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "#PWR04")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -7024,7 +7024,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5cd219ed-4b4f-4825-b9dc-fce0a1a462f6")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR010"
 			(at 134.62 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -7084,7 +7084,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "#PWR06")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -7103,7 +7103,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5d3091e2-2786-4789-ba9a-357c84356176")
-		(property "Reference" "J2"
+		(property "Reference" "J1"
 			(at 35.56 92.7101 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7167,7 +7167,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "J2")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -7185,7 +7185,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5fbc1d36-8c2d-4b25-83b2-eb0390f54a22")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR03"
 			(at 34.29 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -7245,7 +7245,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "#PWR02")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -7359,7 +7359,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "650d02fd-4471-4641-9fc0-0689b1aeece7")
-		(property "Reference" "C5"
+		(property "Reference" "C3"
 			(at 114.3 92.456 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7423,7 +7423,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "C5")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -7611,7 +7611,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "811b376d-4e69-4a72-a8c3-ecfaca169b5e")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR04"
 			(at 63.5 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -7671,7 +7671,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "#PWR010")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -7688,7 +7688,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "825b9733-00b1-49cf-badd-7c24f2bf4c31")
-		(property "Reference" "C6"
+		(property "Reference" "C4"
 			(at 119.38 92.456 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7752,7 +7752,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "C6")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -7770,7 +7770,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8a210470-d6d9-41ca-8c72-cfc3f68b5e2b")
-		(property "Reference" "#FLG01"
+		(property "Reference" "#FLG02"
 			(at 121.92 31.115 0)
 			(hide yes)
 			(show_name no)
@@ -7830,7 +7830,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "#FLG01")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -7996,7 +7996,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9585f7b5-bfcb-457a-919c-dbb055a4f290")
-		(property "Reference" "R3"
+		(property "Reference" "R4"
 			(at 73.914 42.672 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8058,7 +8058,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "R3")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -8076,7 +8076,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "97b39c6d-2c17-40a3-9598-898322fce1b9")
-		(property "Reference" "TP3"
+		(property "Reference" "TP1"
 			(at 29.21 83.0579 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8137,7 +8137,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "TP3")
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -8233,7 +8233,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa10683a-84a3-4573-88ce-0f55412b3b3f")
-		(property "Reference" "#FLG02"
+		(property "Reference" "#FLG01"
 			(at 43.18 69.215 0)
 			(hide yes)
 			(show_name no)
@@ -8293,7 +8293,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "#FLG02")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -8310,7 +8310,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b070a729-a6bc-41a6-8ec7-19e2da30fc40")
-		(property "Reference" "C3"
+		(property "Reference" "C6"
 			(at 151.13 48.006 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8374,7 +8374,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "C3")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -8392,7 +8392,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b27ff74e-6c3c-43ae-8d8d-f2634206105b")
-		(property "Reference" "J1"
+		(property "Reference" "J2"
 			(at 38.1 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8499,7 +8499,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "J1")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -8516,7 +8516,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ba11af35-6e49-43f3-9462-a8a2e7f98fb8")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR05"
 			(at 78.74 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -8576,7 +8576,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "#PWR011")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -8674,7 +8674,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cb9bb092-df7c-4df3-8715-87ad18f71351")
-		(property "Reference" "R5"
+		(property "Reference" "R8"
 			(at 154.432 30.734 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8736,7 +8736,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "R5")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -8753,7 +8753,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d59a059f-2dd2-4af0-b756-f5ac2a7e13f1")
-		(property "Reference" "R7"
+		(property "Reference" "R6"
 			(at 119.888 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8815,7 +8815,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "R7")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -8833,7 +8833,7 @@
 		(dnp no)
 		(uuid "d7dfa0c1-8300-4498-b988-e1c98c8c41b9")
 		(property "Reference" "TH1"
-			(at 57.404 94.488 90)
+			(at 55.372 92.456 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8844,7 +8844,7 @@
 			)
 		)
 		(property "Value" "10 kΩ NTC (103AT)"
-			(at 57.404 91.948 90)
+			(at 62.738 94.488 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8914,7 +8914,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e07137f3-d0fb-455b-9073-db8b5e922053")
-		(property "Reference" "TP1"
+		(property "Reference" "TP3"
 			(at 90.17 28.4479 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8975,7 +8975,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "TP1")
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -8992,7 +8992,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e5807ef9-ec27-43a4-8535-0faad65c7250")
-		(property "Reference" "R6"
+		(property "Reference" "R5"
 			(at 87.884 93.4719 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9056,7 +9056,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "R6")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -9073,7 +9073,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f1f3468d-d045-4b46-a045-b35a4cdae0c3")
-		(property "Reference" "R1"
+		(property "Reference" "R3"
 			(at 73.914 36.068 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9135,7 +9135,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "R1")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -9153,7 +9153,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f40981b1-2fd0-40c9-a556-bb9429d2c9af")
-		(property "Reference" "D3"
+		(property "Reference" "D1"
 			(at 85.09 41.9101 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9217,7 +9217,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "D3")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -9234,7 +9234,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa30eb36-b7e1-4d58-824c-aca992613b97")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR012"
 			(at 156.21 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9294,7 +9294,7 @@
 		(instances
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/fb8b631c-123b-44b9-a5fe-3e4d64d55984"
-					(reference "#PWR07")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)

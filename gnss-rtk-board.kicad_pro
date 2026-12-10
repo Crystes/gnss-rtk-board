@@ -416,7 +416,7 @@
         "uuid": "85de6a69-2218-42bd-98eb-a6232b064cbd"
       }
     ],
-    "used_designators": "#FLG1-2,R1-9,J1-2,TH1,F1,L1,D1-3,U1-2,C1-8,TP1-6,#PWR1-12",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
@@ -427,6 +427,26 @@
     [
       "fb8b631c-123b-44b9-a5fe-3e4d64d55984",
       "01_power_charge"
+    ],
+    [
+      "f94a90f7-f3a4-4db3-beb8-f54cf15b27b2",
+      "02_power_regulation"
+    ],
+    [
+      "5fda8973-f3b4-4b95-8249-ff11665129b8",
+      "03_gnss_rf"
+    ],
+    [
+      "058c0344-6398-4b03-950d-177149845378",
+      "04_mcu_esp32"
+    ],
+    [
+      "244af9fc-44e2-4ede-a7b6-c2854fc377bf",
+      "05_usb_data_storage"
+    ],
+    [
+      "7da7e0a2-9623-49ce-87f2-080ec9831487",
+      "06_sensors_ui"
     ]
   ],
   "text_variables": {},

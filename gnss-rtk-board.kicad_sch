@@ -6,8 +6,238 @@
 	(paper "A4")
 	(lib_symbols)
 	(sheet
-		(at 12.7 12.7)
-		(size 116.84 91.44)
+		(at 13.97 113.03)
+		(size 49.53 78.74)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "058c0344-6398-4b03-950d-177149845378")
+		(property "Sheetname" "04_mcu_esp32"
+			(at 13.97 112.3184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04_mcu_esp32.kicad_sch"
+			(at 13.97 192.3546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "gnss-rtk-board"
+				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 63.5 113.03)
+		(size 52.07 78.74)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "244af9fc-44e2-4ede-a7b6-c2854fc377bf")
+		(property "Sheetname" "05_usb_data_storage"
+			(at 63.5 112.3184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05_usb_data_storage.kicad_sch"
+			(at 63.5 192.3546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "gnss-rtk-board"
+				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 163.83 16.51)
+		(size 72.39 91.44)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5fda8973-f3b4-4b95-8249-ff11665129b8")
+		(property "Sheetname" "03_gnss_rf"
+			(at 163.83 15.7984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03_gnss_rf.kicad_sch"
+			(at 163.83 108.5346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "gnss-rtk-board"
+				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 115.57 113.03)
+		(size 50.8 78.74)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7da7e0a2-9623-49ce-87f2-080ec9831487")
+		(property "Sheetname" "06_sensors_ui"
+			(at 115.57 112.3184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "06_sensors_ui.kicad_sch"
+			(at 115.57 192.3546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "gnss-rtk-board"
+				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 87.63 16.51)
+		(size 76.2 91.44)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f94a90f7-f3a4-4db3-beb8-f54cf15b27b2")
+		(property "Sheetname" "02_power_regulation"
+			(at 87.63 15.7984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_power_regulation.kicad_sch"
+			(at 87.63 108.5346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "gnss-rtk-board"
+				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 13.97 16.51)
+		(size 73.66 91.44)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -22,7 +252,7 @@
 		)
 		(uuid "fb8b631c-123b-44b9-a5fe-3e4d64d55984")
 		(property "Sheetname" "01_power_charge"
-			(at 12.7 11.9884 0)
+			(at 13.97 15.7984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33,7 +263,7 @@
 			)
 		)
 		(property "Sheetfile" "01_power_charge.kicad_sch"
-			(at 12.7 104.7246 0)
+			(at 13.97 108.5346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
