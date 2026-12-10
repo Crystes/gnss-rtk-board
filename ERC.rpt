@@ -1,21 +1,28 @@
-ERC report (2026-12-08T13:54:34, Encoding UTF8)
+ERC report (2026-12-10T23:43:28, Encoding UTF8)
 Report includes: Errors, Warnings, Exclusions
 
 ***** Sheet /
+
+***** Sheet /01_power_charge/
 [pin_not_driven]: Input pin not driven by any Output pins
     ; error
-    @(127.00 mm, 43.18 mm): Symbol U2 Pin 5 [SCL, Input, Line]
-[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
-    ; error
-    @(151.13 mm, 20.32 mm): Symbol #PWR03 Pin 1 [Power input, Line]
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(125.73 mm, 43.18 mm): Global Label 'I2C_SCL'
-[isolated_pin_label]: Label connected to only one pin
-    ; warning
-    @(125.73 mm, 45.72 mm): Global Label 'I2C_SDA'
+    @(124.46 mm, 45.72 mm): Symbol U2 Pin 5 [SCL, Input, Line]
 
- ** ERC messages: 4  Errors 2  Warnings 2
+***** Sheet /02_power_regulation/
+[multiple_net_names]: Both VOUT and +3.3V are attached to the same items; VOUT will be used in the netlist
+    ; warning
+    @(114.30 mm, 21.59 mm): Global Label 'VOUT'
+    @(142.24 mm, 53.34 mm): Symbol #PWR026 Pin 1 [Power input, Line]
+
+***** Sheet /03_gnss_rf/
+
+***** Sheet /04_mcu_esp32/
+
+***** Sheet /05_usb_data_storage/
+
+***** Sheet /06_sensors_ui/
+
+ ** ERC messages: 2  Errors 1  Warnings 1
 
  ** Ignored checks:
     - Global label only appears once in the schematic
