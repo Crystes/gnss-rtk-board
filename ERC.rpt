@@ -1,7 +1,28 @@
-ERC report (2026-12-10T23:43:28, Encoding UTF8)
+ERC report (2026-12-11T13:46:17, Encoding UTF8)
 Report includes: Errors, Warnings, Exclusions
 
 ***** Sheet /
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(86.36 mm, 55.88 mm): Global Label 'GNSS_TXD'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(86.36 mm, 58.42 mm): Global Label 'GNSS_RXD'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(86.36 mm, 63.50 mm): Global Label 'GNSS_TXD2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(86.36 mm, 66.04 mm): Global Label 'GNSS_RXD2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(83.82 mm, 87.63 mm): Global Label 'GNSS_RESET_N'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(124.46 mm, 78.74 mm): Global Label 'GNSS_PPS'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(124.46 mm, 81.28 mm): Global Label 'GNSS_RTK_STAT'
 
 ***** Sheet /01_power_charge/
 [pin_not_driven]: Input pin not driven by any Output pins
@@ -9,12 +30,17 @@ Report includes: Errors, Warnings, Exclusions
     @(124.46 mm, 45.72 mm): Symbol U2 Pin 5 [SCL, Input, Line]
 
 ***** Sheet /02_power_regulation/
-[multiple_net_names]: Both VOUT and +3.3V are attached to the same items; VOUT will be used in the netlist
-    ; warning
-    @(114.30 mm, 21.59 mm): Global Label 'VOUT'
-    @(142.24 mm, 53.34 mm): Symbol #PWR026 Pin 1 [Power input, Line]
 
 ***** Sheet /03_gnss_rf/
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(87.63 mm, 58.42 mm): Symbol U3 Pin 43 [RXD/SPI_MOSI, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(87.63 mm, 66.04 mm): Symbol U3 Pin 26 [RXD2, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(87.63 mm, 86.36 mm): Symbol U3 Pin 49 [~{RESET}, Input, Line]
 
 ***** Sheet /04_mcu_esp32/
 
@@ -22,7 +48,7 @@ Report includes: Errors, Warnings, Exclusions
 
 ***** Sheet /06_sensors_ui/
 
- ** ERC messages: 2  Errors 1  Warnings 1
+ ** ERC messages: 11  Errors 4  Warnings 7
 
  ** Ignored checks:
     - Global label only appears once in the schematic

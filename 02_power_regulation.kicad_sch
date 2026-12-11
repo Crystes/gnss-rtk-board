@@ -1972,12 +1972,6 @@
 		(uuid "b024ace3-19f0-4238-a4ea-e63d5f5ddf7d")
 	)
 	(junction
-		(at 137.16 54.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "baa72e20-518a-40ef-bf81-f758f5cfe340")
-	)
-	(junction
 		(at 27.94 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2264,16 +2258,6 @@
 			(type default)
 		)
 		(uuid "4aa83d20-0ac6-4962-a6ea-97a65aedbc8f")
-	)
-	(wire
-		(pts
-			(xy 132.08 54.61) (xy 137.16 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4c3b4030-801a-4a9c-a4d4-39a55f9a51d3")
 	)
 	(wire
 		(pts
@@ -2647,6 +2631,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 21.59) (xy 114.3 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5613c06-11cf-49c9-a0ab-9ca198a15be9")
+	)
+	(wire
+		(pts
 			(xy 25.4 38.1) (xy 25.4 39.37)
 		)
 		(stroke
@@ -2905,30 +2899,6 @@
 		)
 		(uuid "fcbd9b10-773c-4f5b-aa71-62f4c541e433")
 	)
-	(global_label "VOUT"
-		(shape input)
-		(at 132.08 54.61 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "077c8b62-d12c-40d8-8b01-35c40ece20b3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 124.3776 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "VSYS"
 		(shape input)
 		(at 115.57 31.75 0)
@@ -3038,30 +3008,6 @@
 		(uuid "a7c157d4-f3dd-4dcc-9941-d1aed5be0ed4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 73.6214 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VOUT"
-		(shape input)
-		(at 114.3 21.59 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a91e6b0a-af28-48a5-b8ac-dec0021e6cde")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 122.0024 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4157,6 +4103,83 @@
 			(project "gnss-rtk-board"
 				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/f94a90f7-f3a4-4db3-beb8-f54cf15b27b2"
 					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 114.3 20.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3e5a93b0-09c9-45c9-9655-5f4ddcf60f77")
+		(property "Reference" "#PWR027"
+			(at 114.3 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 114.046 16.764 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 114.3 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "287c0029-d702-4de0-ac89-53cc04813ad3")
+		)
+		(instances
+			(project "gnss-rtk-board"
+				(path "/85de6a69-2218-42bd-98eb-a6232b064cbd/f94a90f7-f3a4-4db3-beb8-f54cf15b27b2"
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
